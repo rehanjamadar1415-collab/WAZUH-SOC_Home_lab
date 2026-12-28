@@ -41,6 +41,7 @@ The CLI and Nmap for to get familiar with Linux commandline and also  they gener
 so I can verify that detections fire accurately and practice distinguishing true positives from noise.
 ## Screenshots
 In this section I have displayed the screenshots of my lab the screenshot are taken before connecting with victim OS and after connecting the victim OS .
+
 1.This screenshot shows the CLI of kali distro the defender one where I  created the WAZUH Lab.In this screen it displays the Verified  official Wazuh Docker deployment directory on kali linux . 
 confirming the single-node and multi-node Compose stacks, indexer-certs-creator for TLS setup, build-docker-images, and wazuh-agent assets were present and owned by the docker group.
 <img width="1280" height="610" alt="WhatsApp Image 2026-12-27 at 1 24 18 PM" src="https://github.com/user-attachments/assets/48488c26-9fe0-4425-918e-34fd5c71c9a3" />
